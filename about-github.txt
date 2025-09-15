@@ -1,0 +1,2 @@
+Git is a very powerful version control tool for our projects helping us to revert to older versions if something goes wrong or breaks down.
+It's a time machine for our projects and let us to experiment our raw ideas without breaking down the main logic.
